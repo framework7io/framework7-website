@@ -1,15 +1,18 @@
-div.sale-banner
-  | 🔥 Black Friday: 50% OFF until November 30 on#{' '}
-  a(href="https://uiinitiative.com" target="_blank") UI Initiative
-  | ,#{' '}
-  a(href="https://studio.swiperjs.com" target="_blank") Swiper Studio
-  | ,#{' '}
-  a(href="https://paneflow.com" target="_blank") PaneFlow
-  | ,#{' '}
-  a(href="https://t0ggles.com" target="_blank") t0ggles
-  |  and#{' '}
-  a(href="https://startpagehq.com" target="_blank") Start Page HQ
-  |  🔥
+//- Sale banner is hidden for now; set to true (and update the text) for the next sale
+- const showSaleBanner = false;
+if showSaleBanner
+  div.sale-banner
+    | 🔥 Black Friday: 50% OFF until November 30 on#{' '}
+    a(href="https://uiinitiative.com" target="_blank") UI Initiative
+    | ,#{' '}
+    a(href="https://studio.swiperjs.com" target="_blank") Swiper Studio
+    | ,#{' '}
+    a(href="https://paneflow.com" target="_blank") PaneFlow
+    | ,#{' '}
+    a(href="https://t0ggles.com" target="_blank") t0ggles
+    |  and#{' '}
+    a(href="https://startpagehq.com" target="_blank") Start Page HQ
+    |  🔥
 
 nav
   .nav-left
