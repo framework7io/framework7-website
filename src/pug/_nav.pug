@@ -1,8 +1,8 @@
-//- Sale banner is hidden for now; set to true (and update the text) for the next sale
-- const showSaleBanner = false;
+//- Sale banner: set to false to hide it after the sale ends
+- const showSaleBanner = true;
 if showSaleBanner
   div.sale-banner
-    | 🔥 Black Friday: 50% OFF until November 30 on#{' '}
+    | 🎄 New Year Sale: 50% OFF on#{' '}
     a(href="https://uiinitiative.com" target="_blank") UI Initiative
     | ,#{' '}
     a(href="https://studio.swiperjs.com" target="_blank") Swiper Studio
@@ -12,7 +12,7 @@ if showSaleBanner
     a(href="https://t0ggles.com" target="_blank") t0ggles
     |  and#{' '}
     a(href="https://startpagehq.com" target="_blank") Start Page HQ
-    |  🔥
+    |  🎄
 
 nav
   .nav-left
